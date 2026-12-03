@@ -1,0 +1,4 @@
+google-adk>=2.14.1
+tavily-python>=0.8.5
+pydantic>=2.9.0
+python-dotenv>=1.0.1

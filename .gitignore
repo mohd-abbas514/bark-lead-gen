@@ -1,0 +1,12 @@
+# Environments & Secrets
+.env
+__pycache__/
+*.pyc
+
+# Chrome & Automation Runtime
+data/bark_browser_profile/
+data/monitor.pid
+data/state/*.db
+data/input/
+data/output/
+scratch/
